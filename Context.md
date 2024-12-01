@@ -1,5 +1,4 @@
-# 컨텍스트
-## 컨텍스트 맵
+# Context Map
 <div align="center">
   <img src="https://github.com/user-attachments/assets/998a985d-413c-4895-a645-a62759a42422" alt="컨텍스트맵" width="1500"/>
 </div>
