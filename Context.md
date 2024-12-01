@@ -1,6 +1,6 @@
 # 컨텍스트 맵
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/998a985d-413c-4895-a645-a62759a42422" alt="컨텍스트맵" width="1500"/>
+  <img src="https://github.com/user-attachments/assets/31b82d89-ec5a-46ee-843c-2d30a05b3ead" alt="컨텍스트맵" width="1500"/>
 </div>
 
 ## 유저 컨텍스트
