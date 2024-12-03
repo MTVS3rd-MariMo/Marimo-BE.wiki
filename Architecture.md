@@ -10,7 +10,7 @@
 
 ## 핫시팅 내용 정리 아키텍처
 <div align="center">
- <img src="https://github.com/user-attachments/assets/fee3bd0e-aa99-4b10-b64a-8e030e5d5722" alt="핫시팅 정리 아키텍처" width="700"/>
+ <img src="https://github.com/user-attachments/assets/834fc970-398f-40de-8bb6-e8a3fa60d957" alt="핫시팅 정리 아키텍처" width="700"/>
 </div>
 
 ## 단체사진 배경 생성 아키텍처
